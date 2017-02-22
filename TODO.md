@@ -1,5 +1,4 @@
-# HR: Kvantni genetski algoritam
-# ENG: The Quantum Genetic Algorithm
+# Kvantni genetski algoritam<br>_The Quantum Genetic Algorithm_
 
 ## Theory research
 * find 5 different papers confirming the superiority of quantum genetic algorithms
