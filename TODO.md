@@ -25,6 +25,7 @@ računala
 algoritama koristeći postojeći programski okvir za evolucijsko 
 računanje
 * Ispitati učinkovitost ostvarenih algoritama i usporediti s 
-postojećim optimizacijskim algoritmima. Radu priložiti izvorne tekstove 
+postojećim optimizacijskim algoritmima
+* Radu priložiti izvorne tekstove 
 programa, dobivene rezultate uz potrebna objašnjenja i korištenu 
-literaturu.
+literaturu
