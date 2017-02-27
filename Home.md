@@ -1,5 +1,5 @@
-# Kvantni genetski algoritam
-# The Quantum Genetic Algorithm
+# Kvantno inspirirani genetski algoritam<br>_The Quantum Inspired Genetic Algorithm_
+# Genetski algoritam inspiriran kvantnom mehanikom<br>_The Genetic Algorithm Inspired By Quantum Mechanics_
 
 ## The actual tasks
 
