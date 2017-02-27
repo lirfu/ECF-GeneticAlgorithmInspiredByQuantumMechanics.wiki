@@ -1,4 +1,4 @@
-# Prijedlozi naslova
+## Prijedlozi naslova
 
 * Kvantno inspirirani genetski algoritam<br>_The Quantum Inspired Genetic Algorithm_
 * Genetski algoritam inspiriran kvantnom mehanikom<br>_The Genetic Algorithm Inspired By Quantum Mechanics_
