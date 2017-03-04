@@ -28,7 +28,7 @@ uz normalizaciju:
 Prostor stanja jednog qBita prikazuje se kružnicom radijusa 1, gdje nasuprotne točke (polovi) predstavljaju klasična stanja.<br>
 Kvantno stanje jednog qBita prikazuje se jednim vektorom iz središta kružnice do točke na njenoj površini.
 
-Sada se otvara mogućnost jednostavnog opisivanja kvantnog stanja, samo jednom varijablom i to kutom vektora:
+Sada se otvara mogućnost jednostavnog opisa kvantnog stanja, samo jednom varijablom i to kutom vektora:
 ```
 Kut Θ je realni broj
 a = cos(Θ)
@@ -36,7 +36,7 @@ b = sin(Θ)
 ```
 Normalizacija je zadovoljena:
 ```
-|a|^2 + |b|^2 = cos^2(Θ) + sin^2(Θ) = 1
+|a|```<sup>2</sup>``` + |b|^2 = cos^2(Θ) + sin^2(Θ) = 1
 ```
 
 ## qRAM (kvantni registar)
