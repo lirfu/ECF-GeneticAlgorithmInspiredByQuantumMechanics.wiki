@@ -58,6 +58,7 @@ Uz dodatno pojednostavljenje opisa kvantnih stanja, registar pohranjuje samo kut
 # Algorithm (QIGA)
 
 **START**
+
 1.  Inicijaliziraj populaciju
 2.  Izmjeri qRAM (pretvorba qBita u klasični bit)
 3.  Evaluiraj klasična mjerenja (niz bitova)
