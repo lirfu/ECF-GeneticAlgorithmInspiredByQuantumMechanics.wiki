@@ -1,5 +1,3 @@
-# Components
-
 ## qBIT:
 
 Superpozicija je pojava u kojoj se elementarna čestica može nalaziti u dva ili više različitih 'kvantnih stanja' istovremeno, fokusiramo se na binarni sustav sa 2 stanja.
