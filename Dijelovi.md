@@ -79,7 +79,7 @@ Svaki qBit svakog registra postavi se u stanje superpozicije:
 ```
 |q> = (|0> + |1>) / sqrt(2)
 ```
-Na taj način ostvarujemo jednaku vjerojatnost mjerenja qBita u svakom od stanja (50% : 50%).
+Na taj način ostvarujemo jednaku vjerojatnost mjerenja qBita u oba stanja (50% : 50%).
 
 ## 2. Izmjeri qRAM (pretvorba qBita u klasični bit) 
 
@@ -97,10 +97,11 @@ Vrijednosti klasičnih bitova pohranjuju se u klasični registar i proslijeđuju
 
 ## 5. Ostatak populacije izmijeni kvantnim vratima
 
-Korištenjem kvantnih vrata ostatak populacije (dakle bez najbolje jedinke) se umjerava s najboljom jedinkom. Na taj način ostatak populacije teži k najboljoj jedinci, tj. umjerava svoje osobine s njome.<br>U konačnici ostvaruje se koncentracija populacije oko najbolje jedinke.
+Korištenjem kvantnih vrata ostatak populacije (dakle bez najbolje jedinke) se umjerava s najboljom jedinkom.<br>
+Na taj način ostatak populacije teži k najboljoj jedinci, tj. umjerava svoje osobine s njome.<br>
+U konačnici ostvaruje se koncentracija populacije oko najbolje jedinke.
 
-Brzina 'učenja' (konvergencije) određena je kutom zakreta (δθ) koji se isčitava iz look-up tablice.<br>Look-up tablicu zadajemo sami, ovisno o problemu za koji ju koristimo.
-
-
+Brzina 'učenja' (konvergencije) određena je kutom zakreta (δθ) koji se isčitava iz look-up tablice.<br>
+Look-up tablicu zadajemo sami, ovisno o problemu za koji ju koristimo.
 
 Rezultat se šalje na ponovno mjerenje i evaluiranje.
