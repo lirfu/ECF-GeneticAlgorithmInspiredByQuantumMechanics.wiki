@@ -12,7 +12,7 @@ Pomoću 1 registra velićine n bitova moguće je pohraniti 1 od mogućih 2^n vri
 Pomoću 1 kvantnog registra velićine n qBita moguće je pohraniti 2^n od mogućih 2^n vrijednosti, odnosno sve vrijednosti od jednom. 
 ```
 
-Superpozicija jednog qBita opisana je vjerojatnosnim amplitudama mjerenja qBita svakom od mogućih stanja.<br>Za opis superpozicije qBita često se koristi Dirac-ova ("bra-ket" odnosno "<x| |x>") notacija:
+Superpozicija jednog qBita opisana je vjerojatnosnim amplitudama qBita svakom od mogućih stanja.<br>Za opis superpozicije qBita često se koristi Dirac-ova ("bra-ket" odnosno "<x| |x>") notacija:
 ```
 |q> = a |0> + b |1> ,  a,b su kompleksni brojevi
 ```
