@@ -1,4 +1,4 @@
-## qBIT:
+# qBIT:
 
 Superpozicija je pojava u kojoj se elementarna čestica može nalaziti u dva ili više različitih 'kvantnih stanja' istovremeno, s određenom vjerojatnošću pronalaženja čestice u svakom od tih stanja.
 
@@ -58,7 +58,7 @@ Normalizacija je zadovoljena:
 
 
 
-## qRegistar (kvantni registar)
+# qRegistar (kvantni registar)
 
 Kvantni registar pohranjuje više qBita u zadanom redoslijedu, te omogućuje ne-destruktivno čitanje i zapisivanje istih.
 ```
