@@ -7,9 +7,11 @@ Kako računala rade u binarnom sustavu, fokusiramo se na binarni kvantni sustav 
 Primjenom qBita, *teoretski* je moguće ostvariti značajna ubrzanja nekih NP problema kvantnim algoritama (Shor-ov algoritam faktorizacije cijelih brojeva, Grover-ov algoritam pretrage nesortiranih polja, ...).<br>Jedan primjer primjene qBita je kvantni registar kao spremnik podataka, kojim se opisuje značaj superpozicije:
 
 ```
-Pomoću 1 registra velićine n bitova moguće je pohraniti 1 od mogućih 2^n vrijednosti.
+Pomoću 1 registra velićine n bitova moguće je pohraniti
+1 od mogućih 2^n vrijednosti.
 
-Pomoću 1 kvantnog registra velićine n qBita moguće je pohraniti 2^n od mogućih 2^n vrijednosti, odnosno sve vrijednosti od jednom. 
+Pomoću 1 kvantnog registra velićine n qBita moguće je pohraniti 
+2^n od mogućih 2^n vrijednosti, odnosno sve vrijednosti od jednom. 
 ```
 
 Superpozicija jednog qBita opisana je vjerojatnosnim amplitudama qBita svakom od mogućih stanja.<br>Za opis superpozicije qBita često se koristi Dirac-ova ("bra-ket" odnosno "<x| |x>") notacija:
