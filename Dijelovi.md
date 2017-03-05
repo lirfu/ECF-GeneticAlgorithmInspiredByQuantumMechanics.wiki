@@ -79,6 +79,7 @@ Uz dodatno pojednostavljenje opisa kvantnih stanja, registar pohranjuje samo kut
 # Algoritam QIGA<br>(Quantum Inspired Genetic Algorithm)
 
 **POČETAK**
+
 1.  Inicijaliziraj populaciju
 
 2.  Izmjeri qRegistre (pretvorba qBita u klasični bit)
