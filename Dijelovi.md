@@ -7,11 +7,9 @@ Kako računala rade u binarnom sustavu, fokusiramo se na binarni kvantni sustav 
 Primjenom qBita, *teoretski* je moguće ostvariti značajna ubrzanja nekih NP problema kvantnim algoritama (Shor-ov algoritam faktorizacije cijelih brojeva, Grover-ov algoritam pretrage nesortiranih polja, ...).<br>Jedan primjer primjene qBita je kvantni registar kao spremnik podataka, kojim se opisuje značaj superpozicije:
 
 ```
-Pomoću 1 registra velićine n bitova moguće je pohraniti
-1 od mogućih 2^n vrijednosti.
+Pomoću 1 registra velićine n bitova moguće je pohraniti 1 od mogućih 2^n vrijednosti.
 
-Pomoću 1 kvantnog registra velićine n qBita moguće je pohraniti 
-2^n od mogućih 2^n vrijednosti, odnosno sve vrijednosti od jednom. 
+Pomoću 1 kvantnog registra velićine n qBita moguće je pohraniti 2^n od mogućih 2^n vrijednosti, odnosno sve vrijednosti od jednom. 
 ```
 
 Superpozicija jednog qBita opisana je vjerojatnosnim amplitudama qBita svakom od mogućih stanja.<br>Za opis superpozicije qBita često se koristi Dirac-ova ("bra-ket" odnosno "<x| |x>") notacija:
@@ -57,8 +55,6 @@ Normalizacija je zadovoljena:
 ```
 
 >  Važno je primjetiti da u oba opisa vrijednosti `|a|^2` i `|b|^2` predstavljaju vjerojatnosti pronalaženja (mjerenja) qBita u stanju `|0>` i `|1>` respektivno.
-
-
 
 # qRegistar (kvantni registar)
 
@@ -120,6 +116,14 @@ Na taj način ostvarujemo jednaku vjerojatnost mjerenja qBita u svakom od stanja
 a = b = 1 / sqrt(2)
 |a|^2 = |b|^2 = 1 / 2
 ```
+
+što znači da su vrijednosti kuteva:
+
+```
+θ = π/4
+```
+
+
 
 > Ponekad se u po završetku inicijalizacije izvršava i izmjena kuta vektora matricom rotacije:
 >
@@ -207,4 +211,73 @@ l = 0.005 // donja granica
 
 Ovim se pristupom velićina kuta zakreta određuje dinamički što generalizira i olakšava korištenje algoritma.
 
-Na kraju rezultat se šalje na ponovno mjerenje i evaluiranje.
+### Kvantna mutacija
+
+* *Inverzija*
+
+  Korištenjem Pauli-jevih X vrata ostvaruje se zamjena vjerojatnosnih amplituda:
+
+  ```
+  / a' \     / 0 1 \  / a \
+  \ b' /  =  \ 1 0 /  \ b /
+  ```
+
+  odnosno korištenjem zapisa s kutem kvantnog vektora:
+
+  ```
+  θ' = π/2 - θ
+  ```
+
+* Umetanje
+
+  Vrši se zamjena dvaju nasumično odabranih qBita unutar qRegistra:
+
+  ```
+  Unutar registra: 
+  [ θ1 | θ2 | θ3 | ... | θi | ... | θn ]
+   
+  zamjene se qBit 1 i 3:
+   [ θ3 | θ2 | θ1 | ... | θi | ... | θn ]
+  ```
+
+### Kvantno križanje
+
+* Klasično
+
+  Za dva qRegistra odabire se točka (indeks) sijecanja, te jedan dobiveni segment zamijeni mjesto s istim u drugom qRegistru:
+
+  ```
+  Registar 1:
+  [ θ1 | θ2 | θ3 | ... | θi | ... | θn ]
+  Registar 2:
+  [ θ1' | θ2' | θ3' | ... | θi' | ... | θn' ]
+
+  Točka presijecanja je između 2 i 3, te se izvrši zamjena.
+  Novi sadržaj registara je:
+
+  Registar 1:
+  [ θ1 | θ2 | θ3' | ... | θi' | ... | θn' ]
+  Registar 2:
+  [ θ1' | θ2' | θ3 | ... | θi | ... | θn ]
+  ```
+
+* Interferencijom
+
+  Vrši se rekombinacija qBita po više qRegistara na način da se za svaki qRegistar biraju qBiti po dijagonali.<br>
+  Dakle, za prvi qRegistar uzima se 1. qBit prvog qRegistra, 2. drugog, 3. trećeg i td., dok za drugi qRegistar uzima se 2. qBit prvog qRegistra, 3. drugog, 4. trećeg i td.
+
+  Primjer:
+
+  ```
+  Populacija prije križanja:
+  [ θ11 | θ12 | θ13 | ... | θ1i | ... | θ1n ]
+  [ θ21 | θ22 | θ23 | ... | θ2i | ... | θ2n ]
+  [ θ31 | θ32 | θ33 | ... | θ3i | ... | θ3n ]
+  ...
+
+  Populacija nakon križanja:
+  [ θ11 | θ22 | θ33 | ... | θii | ... | θnn ]
+  [ θ12 | θ23 | θ34 | ... | θi(i+1) | ... | θn1 ]
+  [ θ13 | θ24 | θ35 | ... | θi(i+2) | ... | θn2 ]
+  ...
+  ```
