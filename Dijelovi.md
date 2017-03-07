@@ -24,14 +24,14 @@ uz normalizaciju:
 Dodatno, zbog lakše matematičke primjene koristi se i vektorska notacija:
 
 ```
-	    / a \
+        / a \
 |q>  =  \ b /
 ```
 
 Prostor stanja jednog qBita prikazuje se Bloch sferom, gdje nasuprotne točke (polovi) predstavljaju klasična stanja.<br>
 Kvantno stanje jednog qBita prikazuje se jednim vektorom iz središta sfere do točke na njenoj površini.
 
-Pojednostavljenje opisa qBita može se izvesti uklanjanjem 3. dimenzije. To je dozvoljeno jer se rotacijom vektora oko *z*-osi dobivaju ekvivalentna stanja (`a` i `b` se ne mijenjaju).<br>Opis pojednostavljenog kvantnog stanja je slijedeći:
+Pojednostavljenje opisa qBita može se izvesti uklanjanjem 3. dimenzije. To je dozvoljeno jer se rotacijom vektora oko *z*-osi dobivaju ekvivalentna kvantna stanja.<br>Opis pojednostavljenog kvantnog stanja je slijedeći:
 ```
 |q> = a |0> + b |1> ,  a,b su realni brojevi
 ```
@@ -40,18 +40,18 @@ uz normalizaciju:
 |a|^2 + |b|^2 = 1
 ```
 
-Prostor stanja jednog qBita prikazuje se kružnicom radijusa 1, gdje točka (0, 1) predstavlja stanje |1> a točka (1, 0) predstavlja stanje |0>.<br>
+Prostor stanja jednog qBita prikazuje se kružnicom radijusa 1, gdje točka (0, 1) predstavlja stanje |1> a točka (0, -1) predstavlja stanje |0>.<br>
 Kvantno stanje jednog qBita prikazuje se jednim vektorom iz središta kružnice do točke na njenoj površini.
 
 Sada se otvara mogućnost jednostavnog opisa kvantnog stanja, samo jednom varijablom i to kutom vektora:
 ```
-Kut vektora θ je realni broj
-a = cos(θ)
-b = sin(θ)
+Kut vektora θ je realni broj iz intervala <-π, π]
+a = cos(θ/2)
+b = sin(θ/2)
 ```
 Normalizacija je zadovoljena:
 ```
-|a|^2 + |b|^2 = cos^2(θ) + sin^2(θ) = 1
+|a|^2 + |b|^2 = cos^2(θ/2) + sin^2(θ/2) = 1
 ```
 
 >  Važno je primjetiti da u oba opisa vrijednosti `|a|^2` i `|b|^2` predstavljaju vjerojatnosti pronalaženja (mjerenja) qBita u stanju `|0>` i `|1>` respektivno.
@@ -120,7 +120,7 @@ a = b = 1 / sqrt(2)
 što znači da su vrijednosti kuteva:
 
 ```
-θ = π/4
+θ = π/2
 ```
 
 
@@ -129,7 +129,7 @@ a = b = 1 / sqrt(2)
 >
 > ```
 > / cos(φ)  -sin(φ) \
-> \ sin(φ)   cos(φ) / , gdje je φ nasumični kut iz intervala <0, π/2]
+> \ sin(φ)   cos(φ) / , gdje je φ nasumični kut iz intervala <-π, π]
 > ```
 > Time se ostvaruje raznolikost populacije i njihovih vektora stanja.
 
@@ -146,7 +146,7 @@ Mjerenje qBita vrši se nasumičnim odabirom boolean vrijednosti na temelju vjer
 ```
 Random r = new Random(0, 1)  // Stvori generator nasumičnih realnih brojeva iz intervala [0, 1>
 
-bool bit = r.next() > cos^2(θ)
+bool bit = r.next() > cos^2(θ/2)
 ```
 
 Vrijednosti klasičnih bitova pohranjuju se u klasični registar i proslijeđuju evaluacijskoj funkciji za izračun fitnessa.
@@ -196,7 +196,7 @@ Postoji standardna tablica koja je korisna za mnoge probleme koja izgleda ovako:
 gdje qi i bi predstavljaju i-ti qBit kromosoma jedinke i najbolje jedinke respektivno, a *φ* određuje količinu zakreta odnosno brzinu evolucije (konvergencije), te se najčešće postavlja na vrijednost iz intervala [0.005π ,0.1π].
 
 > *Look-up* tablicu generalno zadajemo sami ovisno o problemu koji rješavamo i brzina pojedinog algoritma ovisi o njoj. To joj je vrlo veliki nedostatak.
->
+
 > Dodatni nedostatci se pokazuju u praksi.<br>
 > Jedan je prebrza konvergencija zbog koje populacija rapidno gubi raznolikost, stoga algoritam često završi u lokalnom optimumu.<br>
 > Drugi je nemogućnost lokalne pretrage što otežava finu pretragu oko globalnog optimuma.
@@ -225,7 +225,8 @@ Ovim se pristupom velićina kuta zakreta određuje dinamički što generalizira 
   odnosno korištenjem zapisa s kutem kvantnog vektora:
 
   ```
-  θ' = π/2 - θ
+  θ' = π - θ
+  Normaliziraj θ' na interval <-π, π]
   ```
 
 * Umetanje
