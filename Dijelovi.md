@@ -40,7 +40,7 @@ uz normalizaciju:
 |a|^2 + |b|^2 = 1
 ```
 
-Prostor stanja jednog qBita prikazuje se kružnicom radijusa 1, gdje točka (0, 1) predstavlja stanje |1> a točka (0, -1) predstavlja stanje |0>.<br>
+Prostor stanja jednog qBita prikazuje se kružnicom radijusa 1, gdje točka (0, 1) predstavlja stanje |0> a točka (0, -1) predstavlja stanje |1>.<br>
 Kvantno stanje jednog qBita prikazuje se jednim vektorom iz središta kružnice do točke na njenoj površini.
 
 Sada se otvara mogućnost jednostavnog opisa kvantnog stanja, samo jednom varijablom i to kutom vektora:
