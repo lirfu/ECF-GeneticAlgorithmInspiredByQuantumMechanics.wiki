@@ -170,6 +170,12 @@ Rotacija vektora ostvaruje se skalarnim množenjem matrice rotacije s vektorom q
 \ b' /  =  \ sin(δθ)   cos(δθ) /  \ b /
 ```
 
+Zbog potrebe reduciranog zapisa pomoću kuteva, korisna je slijedeća relacija koja se dobiva iz prethodne jednadžbe:
+
+```
+θ' = θ + 2 δθ
+```
+
 Velićina kuta zakreta (*δθ*) određuje smjer i količinu rotacije, te se generalno računa na slijedeći način:
 
 ```
