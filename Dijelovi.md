@@ -228,14 +228,18 @@ Ovim se pristupom velićina kuta zakreta određuje dinamički što generalizira 
   \ b' /  =  \ 1 0 /  \ b /
   ```
 
-  odnosno korištenjem zapisa s kutem kvantnog vektora:
+  odnosno korištenjem zapisa s kutom kvantnog vektora:
 
   ```
-  θ' = π - θ
-  Normaliziraj θ' na interval <-π, π]
+  // θ je normaliziran na interval <-π, π]
+
+  ako(θ > 0)
+    θ' = π - θ
+  inače
+    θ' = -π - θ
   ```
 
-* Umetanje
+* *Zamjena*
 
   Vrši se zamjena dvaju nasumično odabranih qBita unutar qRegistra:
 
@@ -249,7 +253,7 @@ Ovim se pristupom velićina kuta zakreta određuje dinamički što generalizira 
 
 ### Kvantno križanje
 
-* Klasično
+* *Klasično*
 
   Za dva qRegistra odabire se točka (indeks) sijecanja, te jedan dobiveni segment zamijeni mjesto s istim u drugom qRegistru:
 
@@ -268,7 +272,7 @@ Ovim se pristupom velićina kuta zakreta određuje dinamički što generalizira 
   [ θ1' | θ2' | θ3 | ... | θi | ... | θn ]
   ```
 
-* Interferencijom
+* *Interferencijom*
 
   Vrši se rekombinacija qBita po više qRegistara na način da se za svaki qRegistar biraju qBiti po dijagonali.<br>
   Dakle, za prvi qRegistar uzima se 1. qBit prvog qRegistra, 2. drugog, 3. trećeg i td., dok za drugi qRegistar uzima se 2. qBit prvog qRegistra, 3. drugog, 4. trećeg i td.
