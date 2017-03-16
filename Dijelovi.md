@@ -28,8 +28,10 @@ Dodatno, zbog lakše matematičke primjene koristi se i vektorska notacija:
 |q>  =  \ b /
 ```
 
-Prostor stanja jednog qBita prikazuje se Bloch sferom, gdje nasuprotne točke (polovi) predstavljaju klasična stanja.<br>
+Prostor stanja jednog qBita prikazuje se Blochovom sferom, gdje nasuprotne točke (polovi) predstavljaju klasična stanja.<br>
 Kvantno stanje jednog qBita prikazuje se jednim vektorom iz središta sfere do točke na njenoj površini.
+
+![Bloch sfere](https://dal.objectstorage.open.softlayer.com/v1/AUTH_039c3bf6e6e54d76b8e66152e2f87877/images-classroom/bloch-sphere0g2aifid2kpgb9.png)
 
 Pojednostavljenje opisa qBita može se izvesti uklanjanjem 3. dimenzije. To je dozvoljeno jer se rotacijom vektora oko *z*-osi dobivaju ekvivalentna kvantna stanja.<br>Opis pojednostavljenog kvantnog stanja je slijedeći:
 ```
