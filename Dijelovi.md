@@ -221,7 +221,7 @@ Ovim se pristupom velićina kuta zakreta određuje dinamički što generalizira 
 
 ### Kvantna mutacija
 
-* *Inverzija*
+* *Inverzija* (X-vrata)
 
   Korištenjem Pauli-jevih X vrata ostvaruje se zamjena vjerojatnosnih amplituda:
 
