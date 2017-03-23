@@ -86,7 +86,7 @@ Uz dodatno pojednostavljenje opisa kvantnih stanja, registar pohranjuje samo kut
 
 3.  Evaluiraj klasična mjerenja (niz bitova)
 
-**PETLJA**
+**PETLJA DOK (!UVIJET)**
 
 4. Pohrani najboljeg (elitizam)
 
@@ -95,10 +95,6 @@ Uz dodatno pojednostavljenje opisa kvantnih stanja, registar pohranjuje samo kut
 6. Izmjeri qRegistre (pretvorba qBita u klasični bit)
 
 7. Evaluiraj klasična mjerenja (niz bitova)
-
-8. **PROVJERI UVIJET**
-
-    * Ako uvijet nije zadovoljen, skoči na **PETLJA**
 
 **KRAJ**
 
