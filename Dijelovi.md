@@ -96,6 +96,8 @@ Uz dodatno pojednostavljenje opisa kvantnih stanja, registar pohranjuje samo kut
 
 7. Evaluiraj klasična mjerenja (niz bitova)
 
+8. **POVRATAK NA PETLJU**
+
 **KRAJ**
 
 
